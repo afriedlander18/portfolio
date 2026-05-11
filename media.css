@@ -1,0 +1,32 @@
+@charset "utf-8";
+@import url("styles.css");
+
+h1 {
+    text-align: center;
+}
+
+div#titles {
+    text-align: center;
+}
+
+div#content {
+    margin-left: 31%;
+    max-width: 600px;
+    display: flex;
+}
+
+div#content ol, div#content p {
+    flex: 1;
+}
+
+table {
+    margin: 40px auto;
+    width: 60%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+tr#head {
+    margin: 10px 20px;
+}

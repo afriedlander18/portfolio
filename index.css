@@ -1,0 +1,30 @@
+@charset "utf-8";
+@import url("styles.css");
+
+h1 {
+    text-align: center;
+}
+
+p {
+    padding-top: 35vh;
+}
+
+.indexTitle, p {
+    text-size-adjust: 100%;
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.indexTitle {
+
+}
+
+/* section.center-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+} */

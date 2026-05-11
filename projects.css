@@ -1,0 +1,71 @@
+@charset "utf-8";
+@import url("styles.css");
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-left: 5%;
+}
+
+section > div#ib-home {
+    display: float;
+}
+
+img {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.ib-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+}
+
+div#ib-home {
+    padding-top: 20%;
+}
+
+section#horizonUIProj, section#posterProj, section#letterProj {
+    margin-top: 10vh;
+}
+
+section#posterProj {
+}
+
+section#posterProj img{
+    text-align: center;
+    margin-left: 48%;
+}
+
+section#horizonUIProj > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 10vh;
+}
+
+div.left {
+    text-align: right;
+}
+
+div.right {
+    text-align: left;
+}
+
+section#posterProj {
+    width: 1000px;
+}
+
+/* #letterProj {
+    position: relative;
+}
+
+#letterProj img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: auto;
+} */

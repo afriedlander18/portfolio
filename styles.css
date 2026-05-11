@@ -1,0 +1,309 @@
+@charset "utf-8";
+/* @import url("nav.css");
+@import url("about.css"); */
+
+* {
+    font-family: 'Space Mono', monospace;
+    color: rgb(222, 173, 173);
+}
+
+/* Heading Styles */
+
+h1 {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 65px;    
+}
+
+/* Body Styles */
+
+body {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+/* Navigation Styles */
+
+ul.navbar {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 10%;
+    list-style: none;
+    padding-left: 2%;
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    transition: background-color 0.4s ease;
+}
+
+ul.navbar:hover {
+    background-color: rgb(96, 66, 66);
+    transition: background-color 0.4s ease;
+}
+
+ul.navbar li {
+  position: relative;
+}
+
+ul.navbar a {
+  color: beige;
+  text-decoration: none;
+  transition: color 0.4s ease;
+}
+
+ul.navbar a:hover {
+  color: rgb(222, 173, 173);
+}
+
+ /* DROPDOWN (hidden state)   */
+  ul.subnav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  background-color: rgb(96, 66, 66);
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}  
+
+  /* DROPDOWN ITEMS   */
+  ul.subnav li {
+  padding: 8px 12px;
+}
+
+ul.subnav a {
+  display: block;
+  color: beige;
+}  
+
+  /* SHOW DROPDOWN   */
+  ul.navbar li:hover .subnav {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}   
+
+ 
+ul.navbar:hover {
+    background-color: rgb(96, 66, 66);
+    transition: background-color 0.4s ease;
+}
+
+ul.navbar a {
+    color: beige;
+}
+
+ul.navbar a:hover {
+    color: rgb(250, 208, 140);
+    transition: color 0.4s ease;
+}
+
+ul.subnav {
+    position: absolute;
+    list-style-type: none;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+a.subnavTitle:hover+ul.subnav, ul.subnav:hover {
+    visibility: visible;
+    opacity: 100;
+    background-color: rgb(96, 66, 66);
+    transition: opacity 0.4s ease;
+}  
+
+
+/* FOOTER STYLES */
+
+footer {
+    background-color: rgb(96, 66, 66);
+    padding: 10px;
+    display: block;
+    bottom: 0;
+    text-align: right;
+    margin-top: auto;
+}
+
+/* IMAGE LAYOUT STYLES */
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* OTHER STYLES */
+
+.subscript {
+    font-size: 10px;
+}
+
+
+/* * {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    font-family: 'Space Mono', monospace;
+}
+
+html {
+    color: rgb(222, 173, 173);
+}
+
+body {
+    display: grid;
+    font-family: 'Space Mono', monospace;
+    font-size: x-large;
+    background: url("assets/eclipse_sky.jpeg");
+    background-position: center -250px;
+}
+
+
+html, body {
+    height: 100%;
+}
+
+
+.moon {
+    z-index: -1;
+    padding-left: 40%;
+} */
+
+/* INDEX.HTML */
+
+/* #homepage-text {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height: 0vh;
+    position: static;
+} */
+
+/* html {
+    color: rgb(222, 173, 173);
+    background: url("assets/eclipses.jpeg");
+    background-position: center;
+    background-color: black;
+    background-repeat: repeat;
+    background-size: 1000px;
+}
+
+body {
+    display: grid;
+    font-family: 'Space Mono', monospace;
+    font-size: x-large;
+    background: url("assets/eclipse_sky.jpeg");
+    background-position: center -250px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+html, body {
+    height: 100%;
+}
+
+h1 {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 75px;
+}
+
+h2, p {
+    font-size: 1.5em;
+}
+
+p {
+    padding-bottom: 2%;
+}
+
+p.subscript {
+    padding-top: 2%;
+    font-size: x-small;
+} */
+
+
+
+
+/* html, body {
+    height: 100%;
+    margin: 0;
+}
+
+article, aside, details, dl, figcaption, figure, footer, header, main, nav, section {
+	display: block;
+}
+
+body {
+    display: grid;
+    font-family: 'Space Mono', monospace;
+    font-size: x-large;
+    background: url("assets/eclipse.JPG");
+    background-position: center -250px;
+}
+
+body.home {
+    grid-template-rows: 1fr auto;
+}
+
+a {
+    text-decoration: none;
+}
+  
+h1 {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 75px;
+}
+
+h2, h6 {
+    display: inline;
+}
+
+h6 {
+    font-size: 0.4em;
+}
+
+  p#aboutp1  {
+    max-width: 80%;
+}  
+
+  section {
+    flex: 1;
+}
+
+footer {
+    background: rgb(96, 66, 66);
+    padding: 10px;
+    display: block;
+    bottom: 0;
+    text-align: right;
+}
+
+ul > li > a {
+    list-style-type: none;
+}
+
+.text {
+    color: beige;
+}
+
+.textcenter {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    position: static;
+}
+
+.photos {
+    display: grid;
+}    */

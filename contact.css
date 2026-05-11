@@ -1,0 +1,68 @@
+@charset "utf-8";
+@import url("styles.css");
+
+h1 {
+    text-align: center;
+}
+
+form#contactform {
+    max-width: 800px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 10vh;
+}
+
+form#contactform > fieldset {
+    border-radius: 8px;
+    flex: 1 1 300px;
+    font-size: 0.85em;
+    padding: 10px;
+    margin: 10px;
+}
+
+div.formRow {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 7px 0px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+textarea {
+    margin-top: 10px;
+    height: 100px;
+    width: 96%;
+}
+
+.formRow label, .formRow input {
+    flex: 1;
+}
+
+.formRow label {
+    text-align: left;
+}
+
+.formRow input {
+    text-align: right;
+    background-color: rgb(23, 23, 23);
+}
+
+textarea {
+    background-color: rgb(23, 23, 23);
+}
+
+div#buttons {
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+div#buttons input {
+    background-color: rgb(23, 23, 23);
+}

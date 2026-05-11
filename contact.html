@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Final Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="contact.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="resume.html">Resume</a></li> -->
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="#" class="subnavTitle">Fun</a>
+                    <ul class="subnav">
+                        <li><a href="photos.html">Photography</a></li>
+                        <li><a href="media.html">Content Creation</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Get in touch with me.</h1>
+        <form id="contactform">
+            <fieldset id="enterInfo">
+                <legend>Your Information</legend>
+                <div class="formRow">
+                    <label for="name">First Name (Required)</label>
+                    <input name="custName" id="name" type="text" required />
+                </div>
+                <div class="formRow">
+                    <label for="name">Last Name (Required)</label>
+                    <input name="custName" id="name" type="text" required />
+                </div>
+                <div class="formRow">
+                    <label for="phone">Phone Number</label>
+                    <input name="custPhone" id="phone" type="tel" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" />
+                </div>
+                <div class="formRow">
+                    <label for="mail">E-mail (Required)</label>
+                    <input name="custEmail" id="mail" type="email" required />
+                </div>
+                    <label for="mailCB"><br>Where did you find me?<br></label>
+                    <label for="hear1">Word of mouth</label>
+                    <input name="hearFrom" id="hear1" value="yes" type="radio" />
+                    <label for="hear1">Online</label>
+                    <input name="hearFrom" id="hear1" value="yes" type="radio" />
+                    <label for="hear1">Past correspondence</label>
+                    <input name="hearFrom" id="hear1" value="yes" type="radio" />
+            </fieldset>
+            <fieldset id="meetingInfo">
+               <legend>Let's Discuss:</legend>
+               <div class="formRow">
+                  <fieldset class="optGroup">
+                    <label for="fDesign">Design</label>
+                    <input name="sTalkAbout" id="fDesign" value="design" type="checkbox" />
+                    <label for="fContent">Content Creation</label>
+                    <input name="sTalkAbout" id="fContent" value="content" type="checkbox" />
+                    <label for="fOther">Other</label>
+                    <input name="sTalkAbout" id="fOther" value="other" type="checkbox" />
+                  </fieldset>
+               </div>
+   
+               </div>
+               <label for="commBox">If other, please elaborate.<br/></label>
+               <textarea name="custInquire" id="queryBox"></textarea>
+            </fieldset>
+            <div id="buttons">
+               <input type="submit" value="Submit" />
+               <input type="reset" value="Clear" />
+            </div>
+         </form>
+    </section>
+    <footer>This is a footer.</footer>
+
+</body>
+</html>
